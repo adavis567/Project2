@@ -1,4 +1,5 @@
 CXX = g++
+
 CXXFLAGS = -std=c++17 -Wall -Wextra -pedantic -Iinclude
 
 TARGET = campus
