@@ -31,3 +31,14 @@ All team members contribute to:
 * Maintaining project documentation.
 * Ensuring the GitHub repository and final submitted ZIP contain matching files.
 * Compiling and testing the project on the UNT CSE CELL machines.
+
+Individual Reflecions:
+Anthony: I developed the facility management system, including the custom hash table with separate chaining, 
+facility ID validation, facility searches, and category reporting. I also reviewed Eyob’s DepartmentTree module and 
+helped test the integration of the different project components. One issue I found and fixed was inconsistent 
+facility ID handling, ensuring searches worked correctly regardless of capitalization. Through this project, I gained 
+experience implementing custom data structures, debugging, testing, and integrating code with a team.
+
+Caleb:
+
+Eyob:
