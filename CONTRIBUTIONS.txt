@@ -39,6 +39,8 @@ helped test the integration of the different project components. One issue I fou
 facility ID handling, ensuring searches worked correctly regardless of capitalization. Through this project, I gained 
 experience implementing custom data structures, debugging, testing, and integrating code with a team.
 
-Caleb:
+Caleb: I built a campus navigation system using graphs and trees. I created the campus graph by loading building and connection data from files, then used an adjacency list structure to represent how buildings were connected across campus.
+I implemented BFS to identify reachable buildings and find the shortest path. I also created functions to display the graph, generate graph stats and produce connectivity reports that showed how the campus network was organized. 
+In addition to that I created a department tree and implemented preorder, post-order and level order traversals to display department info. I then connected everything through the menu that allowed users to choose different features to interact with.
 
 Eyob:
