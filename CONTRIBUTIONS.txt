@@ -39,11 +39,14 @@ helped test the integration of the different project components. One issue I fou
 facility ID handling, ensuring searches worked correctly regardless of capitalization. Through this project, I gained 
 experience implementing custom data structures, debugging, testing, and integrating code with a team.
 
-Caleb: I built a campus navigation system using graphs and trees. I created the campus graph by loading building and connection data from files, then used an adjacency list structure to represent how buildings were connected across campus.
-I implemented BFS to identify reachable buildings and find the shortest path. I also created functions to display the graph, generate graph stats and produce connectivity reports that showed how the campus network was organized. 
-In addition to that I created a department tree and implemented preorder, post-order and level order traversals to display department info. I then connected everything through the menu that allowed users to choose different features to interact with.
+Caleb: I built a campus navigation system using graphs and trees. I created the campus graph by loading building and connection data from files, then used an adjacency list 
+structure to represent how buildings were connected across campus. I implemented BFS to identify reachable buildings and find the shortest path. I also created functions to 
+display the graph, generate graph stats and produce connectivity reports that showed how the campus network was organized. In addition to that I created a department tree and 
+implemented preorder, post-order and level order traversals to display department info. I then connected everything through the menu that allowed users to choose different 
+features to interact with.
 
-Eyob: I worked on developing the department tree for the campus navigation system. I created the structure used to organize university departments into a hierarchy, including loading department information from files and validating the data.
-I also implemented functions to add and search for departments, making sure the program could handle invalid entries, duplicate departments, and missing parent departments. 
-I also developed the preorder, postorder, and level order traversal functions to display the department hierarchy in different ways. In addition, I worked on generating department statistics and managing memory cleanup for the tree. 
-Through this project, I gained experience working with tree data structures, implementing traversal algorithms, handling file data, and making sure different parts of the program worked correctly.
+Eyob: I worked on developing the department tree for the campus navigation system. I created the structure used to organize university departments into a hierarchy, 
+including loading department information from files and validating the data. I also implemented functions to add and search for departments, making sure the program could 
+handle invalid entries, duplicate departments, and missing parent departments. I also developed the preorder, postorder, and level order traversal functions to display the
+department hierarchy in different ways. In addition, I worked on generating department statistics and managing memory cleanup for the tree. Through this project, 
+I gained experience working with tree data structures, implementing traversal algorithms, handling file data, and making sure different parts of the program worked correctly.
